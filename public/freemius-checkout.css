@@ -1,22 +1,22 @@
-/* RegDecode — professional Freemius checkout (RegDecode brand)
+/* RegDecode — Stripe-style Freemius checkout (same as RegXtract)
    Hosted at https://www.regdecode.site/freemius-checkout.css
    Paste that URL in Freemius: Plans -> Customization -> Custom Checkout CSS file */
 
 :root {
-  /* Primary / accent — RegDecode blue */
-  --fs-ds-theme-primary-accent-color: #0284c7;
-  --fs-ds-theme-primary-accent-color-hover: #0369a1;
+  /* Primary / accent — Stripe purple */
+  --fs-ds-theme-primary-accent-color: #635bff;
+  --fs-ds-theme-primary-accent-color-hover: #544ee0;
 
-  /* Freemius brand palette -> RegDecode sky/navy shades */
-  --fs-ds-freemius-100: #e0f2fe;
-  --fs-ds-freemius-200: #bae6fd;
-  --fs-ds-freemius-300: #7dd3fc;
-  --fs-ds-freemius-400: #38bdf8;
-  --fs-ds-freemius-500: #0284c7;
-  --fs-ds-freemius-600: #0369a1;
-  --fs-ds-freemius-700: #075985;
-  --fs-ds-freemius-800: #0c4a6e;
-  --fs-ds-freemius-900: #082f49;
+  /* Freemius brand palette -> Stripe purple shades */
+  --fs-ds-freemius-100: #eceaff;
+  --fs-ds-freemius-200: #d6d2ff;
+  --fs-ds-freemius-300: #b3adff;
+  --fs-ds-freemius-400: #8f88ff;
+  --fs-ds-freemius-500: #635bff;
+  --fs-ds-freemius-600: #544ee0;
+  --fs-ds-freemius-700: #453fc4;
+  --fs-ds-freemius-800: #3731a3;
+  --fs-ds-freemius-900: #2a2580;
 
   /* Neutral palette — Stripe grays */
   --fs-ds-neutral-10: #f7f7f8;
@@ -43,7 +43,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Inputs — clean professional style */
+/* Inputs — Stripe style */
 input[type="text"],
 input[type="email"],
 input[type="tel"],
@@ -52,7 +52,7 @@ input[type="password"],
 select,
 textarea {
   border: 1px solid #d8dae0 !important;
-  border-radius: 10px !important;
+  border-radius: 8px !important;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
   font-size: 15px !important;
   color: #30313d !important;
@@ -67,8 +67,8 @@ input[type="number"]:focus,
 input[type="password"]:focus,
 select:focus,
 textarea:focus {
-  border-color: #0284c7 !important;
-  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.18) !important;
+  border-color: #635bff !important;
+  box-shadow: 0 0 0 3px rgba(99, 91, 255, 0.18) !important;
   outline: none !important;
 }
 
@@ -78,34 +78,34 @@ label {
   color: #4a4d57 !important;
 }
 
-/* Primary pay button — RegDecode navy-to-blue */
+/* Primary pay button — Stripe style */
 button[type="submit"],
 input[type="submit"] {
-  background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%) !important;
+  background: #635bff !important;
   border: none !important;
-  border-radius: 10px !important;
+  border-radius: 8px !important;
   color: #ffffff !important;
   font-weight: 700 !important;
   font-size: 16px !important;
-  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35) !important;
+  box-shadow: 0 2px 6px rgba(99, 91, 255, 0.35) !important;
   transition: background 0.15s ease !important;
 }
 
 button[type="submit"]:hover,
 input[type="submit"]:hover {
-  background: linear-gradient(135deg, #082f49 0%, #0369a1 100%) !important;
+  background: #544ee0 !important;
 }
 
 /* Links */
 a {
-  color: #0284c7;
+  color: #635bff;
 }
 
 a:hover {
-  color: #0369a1;
+  color: #544ee0;
 }
 
-/* Compact, cleaner spacing */
+/* Compact, cleaner spacing — closer to the Stripe feel */
 h1, h2, h3 {
   letter-spacing: -0.02em !important;
   color: #1a1b25 !important;
