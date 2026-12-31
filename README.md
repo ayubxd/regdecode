@@ -23,18 +23,23 @@ npm start
 
 ## Before launch (Sam's decisions)
 
-1. **Checkout** — not connected yet. Sam has not given a RegDecode payment
-   link, and RegXtract's checkout is deliberately not reused. Set
-   `NEXT_PUBLIC_CHECKOUT_URL` in Vercel (or paste the link in
-   `lib/config.ts`) once provided. Until then Buy Now shows "checkout not
-   available" and submits nothing. Price is £55 like RegXtract until Sam
-   says otherwise.
+1. **Checkout** — Freemius product 40149 / plan 91541 (link given by Sam
+   31 Dec 2026), set in `lib/config.ts`. Read-only check that day: checkout
+   item "PDF Digital report", total £58.00 GBP one-time; site price raised
+   to £58 on Sam's go-ahead so site and checkout match.
+   Buy Now emails the entry form first, then redirects to this checkout.
+   Freemius Redirect Checkout for this product should point to
+   https://regdecode.site/thank-you for the auto report download.
 2. **Contact email** — defaults to `support@regdecode.site` (mailbox not
    verified); override with `NEXT_PUBLIC_CONTACT_EMAIL`.
-3. **Order-entry email** — `/api/order` emails REG + modal form to
-   `NOTIFY_EMAIL_TO` via Gmail SMTP. Set `GMAIL_USER`, `GMAIL_APP_PASSWORD`,
-   `NOTIFY_EMAIL_TO` in Vercel environment variables (see `.env.example`).
-   Never commit secret values.
+3. **Order-entry email** — like RegXtract: `/api/order` emails REG + modal
+   form (model, year, customer email, policy accepted, UK time; Reply-To =
+   customer) to `NOTIFY_EMAIL_TO` via Gmail SMTP, subject
+   "New RegDecode order — {REG} ({model}, {year})". Set `GMAIL_USER`,
+   `GMAIL_APP_PASSWORD`, `NOTIFY_EMAIL_TO` in the RegDecode Vercel project
+   (same values as RegXtract; see `.env.example`). Never commit secret
+   values. Until env vars are set, Buy Now returns an error and does not
+   redirect to checkout.
 4. **Report PDF branding** — `/thank-you` auto-download reuses the EpicVin
    report API with `brandName: "RegDecode"`. That API currently only has
    RegXtract / Vehicle Check / EpicVin Pro logo branches, so a RegDecode

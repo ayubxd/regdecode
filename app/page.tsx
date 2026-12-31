@@ -57,7 +57,7 @@ export default function HomePage() {
         <div className="wrap">
           <div className="stat"><b>{checkCategories.length} detail areas</b><span>Engine, gearbox, make, model, fuel &amp; more</span></div>
           <div className="stat"><b>1 registration</b><span>That's all you need to start</span></div>
-          <div className="stat"><b>£55 one-time</b><span>Complete report, no subscription</span></div>
+          <div className="stat"><b>£58 one-time</b><span>Complete report, no subscription</span></div>
           <div className="stat"><b>Plain English</b><span>Clear vehicle details, no jargon</span></div>
         </div>
       </section>
@@ -171,7 +171,7 @@ export default function HomePage() {
           <div className="section-head center">
             <span className="eyebrow"><ClipboardCheck size={15} aria-hidden="true" /> Pricing</span>
             <h2>One report. One clear price.</h2>
-            <p>No subscriptions and no hidden fees — £55 one-time for the complete vehicle details report.</p>
+            <p>No subscriptions and no hidden fees — £58 one-time for the complete vehicle details report.</p>
           </div>
           <div className="grid" style={{ maxWidth: 480, marginInline: "auto" }}>
             {plans.map((plan) => (
