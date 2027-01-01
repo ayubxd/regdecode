@@ -6,7 +6,7 @@ import { plans } from "@/lib/config";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "RegDecode pricing: the full UK vehicle history report for £58 one-time. No subscriptions, no hidden fees.",
+    "RegDecode pricing: the full UK vehicle history report for £59 one-time. No subscriptions, no hidden fees.",
 };
 
 export default function PricingPage() {
@@ -17,7 +17,7 @@ export default function PricingPage() {
           <span className="eyebrow">Pricing</span>
           <h1>One report. One clear price.</h1>
           <p>
-            The complete vehicle history report for £58 one-time. No
+            The complete vehicle history report for £59 one-time. No
             subscription, no hidden fees.
           </p>
         </div>

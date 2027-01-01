@@ -195,7 +195,10 @@ export default function OrderModal({
             )}
           </button>
           <p className="modal-secure">
-            <Lock size={14} aria-hidden="true" /> Secure checkout via Freemius · One-time payment
+            <Lock size={14} aria-hidden="true" /> Secure checkout via Payoneer · One-time payment
+          </p>
+          <p className="modal-secure">
+            We&apos;re taking payment via our partner <b>Epicvin</b>.
           </p>
         </form>
       </div>
