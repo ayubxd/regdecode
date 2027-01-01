@@ -23,14 +23,13 @@ npm start
 
 ## Before launch (Sam's decisions)
 
-1. **Checkout** — Payoneer payment-request link (given by Sam 1 Jan 2027),
-   set in `lib/config.ts`; site price £59. Read-only check that day:
-   payee "Epicvin pro", item "Digital report", total £59.99 GBP, due
-   6 Jan 2027, no single-use statement; same link as EpicVin Pro.
-   Freemius removed for now (previous: product 40149 / plan 91541,
-   £58.00) — restore when Sam says so. Buy Now emails the entry form
-   first, then redirects to this checkout. Payoneer has no
-   auto-redirect to https://regdecode.site/thank-you.
+1. **Checkout** — Freemius product 40149 / plan 91541, restored
+   1 Jan 2027 on Sam's word after a brief Payoneer spell; site price
+   £58 matching the checkout total (£58.00, item "RegDecode Digital
+   report", purple custom CSS applied — read-only check 1 Jan 2027).
+   Buy Now emails the entry form first, then redirects to this
+   checkout. Freemius Redirect Checkout should point to
+   https://regdecode.site/thank-you.
 2. **Contact email** — defaults to `support@regdecode.site` (mailbox not
    verified); override with `NEXT_PUBLIC_CONTACT_EMAIL`.
 3. **Order-entry email** — like RegXtract: `/api/order` emails REG + modal

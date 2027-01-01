@@ -307,13 +307,7 @@ button, input { font: inherit; }
   to { opacity: 1; transform: none; }
 }
 .modal h2 { font-size: 1.55rem; margin: 16px 0 10px; }
-.modal-sub { color: var(--muted); font-size: 0.98rem; margin-bottom: 14px; }
-.modal-partner {
-  background: var(--primary-soft); color: var(--primary-strong);
-  border-radius: 12px; padding: 12px 15px; font-size: 0.95rem;
-  font-weight: 700; text-align: center; margin-bottom: 22px;
-}
-.modal-partner b { color: var(--primary); }
+.modal-sub { color: var(--muted); font-size: 0.98rem; margin-bottom: 24px; }
 .modal-sub .mini-plate { vertical-align: middle; margin-inline: 2px; }
 .modal-close {
   position: absolute; top: 16px; right: 16px;

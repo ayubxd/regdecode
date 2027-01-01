@@ -127,9 +127,6 @@ export default function OrderModal({
           details below so we can match the report to the right car.
         </p>
 
-        <p className="modal-partner">
-          We&apos;re taking payment via our partner <b>Epicvin</b>.
-        </p>
 
         <form onSubmit={buyNow} noValidate>
           <div className="field">
@@ -199,7 +196,7 @@ export default function OrderModal({
             )}
           </button>
           <p className="modal-secure">
-            <Lock size={14} aria-hidden="true" /> Secure checkout via Payoneer · One-time payment
+            <Lock size={14} aria-hidden="true" /> Secure checkout via Freemius · One-time payment
           </p>
         </form>
       </div>
